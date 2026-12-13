@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.circ.bak
+*.circ~
+*.bak
+*.tmp
+*.jar
+*.exe
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+build/

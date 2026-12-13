@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.circ text eol=lf
+*.hex text eol=lf
+*.png binary
